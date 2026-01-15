@@ -42,9 +42,6 @@ used in robotics, imitation learning, and human–computer interaction.
 
 ---
 
-
----
-
 ## 🚀 Installation & Run
 
 ### 1️⃣ Clone the repository
